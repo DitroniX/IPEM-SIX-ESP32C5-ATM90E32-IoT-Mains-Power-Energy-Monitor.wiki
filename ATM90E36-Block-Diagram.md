@@ -1,1 +1,0 @@
-![ATM90E36 Block Diagram](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/ATM90E36A%20Block%20Diagram.png)
