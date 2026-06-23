@@ -1,8 +1,5 @@
-**DitroniX Mains Power IoT Energy Monitor Comparison**
+## Compare DitroniX Mains Power IoT Energy Monitor Options
 
-Home | Education | Commercial | Industrial | Farming & Agriculture
+Should you wish to explore all the DitroniX Mains Power Energy Monitor boards, a cross reference chart is available.
 
-![DitroniX Mains Power IoT Energy Monitor Comparison](https://github.com/DitroniX/DitroniX/blob/main/Files/DitroniX%20Mains%20Power%20IoT%20Energy%20Monitor%20Comparison.jpg)
-
-PDF
-[DitroniX Mains Power IoT Energy Monitor Comparison PDF](https://github.com/DitroniX/DitroniX/blob/main/Files/DitroniX%20Mains%20Power%20IoT%20Energy%20Monitor%20Comparison.pdf)
+[![Compare DitroniX Mains Power IoT Energy Monitor Options](https://github.com/DitroniX/DitroniX/blob/main/Files/Compare%20DitroniX%20Energy%20Monitors.png?raw=true)](https://github.com/DitroniX/DitroniX/blob/main/Compare%20Mains%20Power%20Energy%20Monitors.md)
