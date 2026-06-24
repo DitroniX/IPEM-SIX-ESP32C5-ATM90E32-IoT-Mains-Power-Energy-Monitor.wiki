@@ -1,6 +1,6 @@
 AC Mains Current on the **IPEM SIX**, is safely monitored using an inductive non-direct connection method. 
 
-![IPEM SIX Preview](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Overview.png)
+![IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20Current%20Monitoring.png)
 
 ## Current Measurement and Cables
 
@@ -11,7 +11,7 @@ The [ATM90E32 has six ADC's](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E
 * Three ADC's for AC current (Current 1, 2 and 3)
 * Three ADC's for AC voltage (Voltage 1, 2 and 3).
 
-The **IPEM SIX**, has two ATM90E32 Energy monitors on the board, this providing up to SIX real-time CT Clamp inputs.
+The **IPEM SIX**, has two independent ATM90E32 Energy monitors on the board, this providing up to SIX real-time CT Clamp inputs.
 
 ### CT Clamps or Current Transformers
 
