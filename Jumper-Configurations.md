@@ -38,7 +38,7 @@ The default board jumpers are those that relate to Single Phase, Six Current inp
 
 The **IPEM SIX** has TWO independent ATM90E32AS Mains monitoring devices.  
 
-Although these share the same mains AC sense inputs, the current monitoring is totally independent, so 3 x 3 current inputs.
+Although these share the same mains AC sense inputs, the current monitoring is totally independent, so 2 Banks of 3 current inputs = 6 Inputs.
 
 ## Voltage
 
