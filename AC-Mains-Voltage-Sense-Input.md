@@ -2,7 +2,9 @@ The **IPEM SIX** ESP32-C5 | ATM90E32 | IoT Mains Power Energy Monitor, has been 
 
 ## AC Voltage Inputs
 
-The boards have a four input terminal block, which allows you to provide a _low voltage_ AC 'signal' which is used by the ATM90E36, to synchronise the mains electricity sinewave and determine the flow of energy, i.e. import and export.
+The boards have a four input terminal block, which allows you to provide a _low voltage_ AC 'signal' which is used by the ATM90E32, to synchronise the mains electricity sinewave and determine the flow of energy, i.e. import and export.
+
+![IPEM SIX - Terminal Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Terminal%20Connections.png)
 
 A low voltage AC signal (8 to 12V AC RMS), is typically provided, for safety reasons, via SELV mains transformer.  
 
