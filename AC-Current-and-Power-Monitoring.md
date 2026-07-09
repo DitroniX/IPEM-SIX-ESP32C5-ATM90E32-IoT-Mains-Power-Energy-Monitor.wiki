@@ -49,7 +49,7 @@ The simple formula being P = I x V.
 
 Example being   240V x 0.5A = 120W
 
-The [mains voltage](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/AC-Mains-Voltage-Sense-Input) is derived from safely sensing the mains AC voltage using a 'step-down' transformer, which importantly provides Galvanic Isolation and reduces the voltage from say 240V, down to 12V AC RMS.   A practical example is using a typical bell transformer.
+The [mains voltage](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/AC-Mains-Voltage-Sense-Input) is derived from safely sensing the mains AC voltage using a 'step-down' transformer, which importantly provides Galvanic Isolation and reduces the voltage from say 240V, down to 12V AC RMS.   A practical example is using a typical bell transformer.
 
 Once we have the AC Voltage, we then monitor the AC Current, which in most home installations, is using a CT Clamp.
 
