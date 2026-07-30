@@ -14,6 +14,7 @@ The jumpers have areas of the board which can be configured.
 * ATM90E32 Configuration
 * RS485 120R Terminating Load
 * GPIO or ADC Input
+* Power Modes
 
 ## Board Power
 
@@ -76,7 +77,6 @@ Although these share the same mains AC sense inputs, the current monitoring is t
 
 ![IPEM SIX - Default Jumpers RS485](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Default%20Jumpers%20RS485.png)
 
-
 ## ADC Input and GPIO
 
 ![IPEM SIX - Default Jumpers ADC or GPIO](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Default%20Jumpers%20ADC%20or%20GPIO.png)
@@ -84,6 +84,12 @@ Although these share the same mains AC sense inputs, the current monitoring is t
 ## Galvanically Isolated OPTO Isolator Output
 
 ![IPEM SIX - OPTO Isolator Output](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20OPTO%20Isolator%20Output.png)
+
+## Power Modes
+
+The ATM90E32 devices have a Power Mode setting.  However for the normal everyday use, this should be set as shown below.
+
+![IPEM SIX - Default Jumpers Power Mode](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Default%20Jumpers%20Power%20Mode.png)
 
 
 
