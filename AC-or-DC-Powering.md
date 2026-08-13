@@ -25,3 +25,5 @@ AC V1, DC or USB.
 [See Jumper Settings](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations#board-power)
 
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/479ae590-c958-4261-8287-cfae35cad023" />
+
+Further information and discussion can also be found in the [AC Powering of IPEM Boards](https://github.com/DitroniX/DitroniX/discussions/8) 
