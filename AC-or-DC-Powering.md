@@ -21,3 +21,5 @@ Fitting the ‘AC to DC’ Jumper allows the IPEM Plus to be powered from either
 AC V1, DC or USB.
 
 **NOTE**: If two, split or three phase AC inputs are used.  Then leave the V1-V2 and V2-V3 jumpers OFF!  AC power will be taken from V1 only.
+
+[See Jumper Settings](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations#board-power)
