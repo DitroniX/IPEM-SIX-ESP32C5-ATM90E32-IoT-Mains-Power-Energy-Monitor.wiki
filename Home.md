@@ -1,6 +1,9 @@
 Welcome to the **IPEM SIX** | ESP32C5 ATM90E32 IoT Mains Power Energy Monitor wiki!
 
-IPEM SIX Preview
+The IPEM SIX is also featured on the below YouTube page.  This also showing configuration and jumper settings.
+
+IPEM SIX Integration to ESPHome and Home Assistant https://www.youtube.com/watch?v=qVG5GQhBSsg
+
 
 ![IPEM SIX Preview](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Overview.png)
 
