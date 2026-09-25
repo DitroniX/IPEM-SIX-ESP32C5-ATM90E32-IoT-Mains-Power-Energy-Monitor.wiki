@@ -6,7 +6,7 @@ The IPEM SIX is also featured on the below YouTube page.  This also showing conf
 
 * IPEM SIX Integration to ESPHome and Home Assistant https://www.youtube.com/watch?v=qVG5GQhBSsg
 
-<img width="1280" height="720" alt="Slide1" src="https://github.com/user-attachments/assets/d8c69f43-3c92-4e1f-b34d-bcb1bb631858" />
+<img width="1600" alt="Slide1" src="https://github.com/user-attachments/assets/d8c69f43-3c92-4e1f-b34d-bcb1bb631858" />
 
 ### IPEM SIX Overview
 
