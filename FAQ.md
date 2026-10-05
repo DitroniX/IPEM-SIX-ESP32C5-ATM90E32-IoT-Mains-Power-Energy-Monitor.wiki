@@ -35,7 +35,19 @@ The ATM90E36A Registers IgainA, IgainB, IgainC and IgainN, would be adjusted to 
 
 For register details see the [Wiki Register](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32-Registers) Page
 
+## What is the maximum current of the OPTO output?
 
+The OPTO is a PC817C and has a absolute maximum collector current (Ic), of 50mA
+
+## Can I use the ADC input as a means of control?
+
+Absolutely, the ADS1115 can be used as a 'binary' input, or a voltage input.  
+
+Just read the ADC input an apply your firmware logic as needed.
+
+## What is the ADC voltage input range?
+
+The ADC input is controllable.  0 to 3V3, or 0 to 75V maximum.
 
 
 
