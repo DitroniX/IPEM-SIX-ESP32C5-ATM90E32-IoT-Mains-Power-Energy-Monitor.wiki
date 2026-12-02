@@ -4,7 +4,7 @@ It has a large range of registers which can be read, or written too, which contr
 
 It is important to set the required registers for correct operation.   
 
-The below document has been put together in order to provide an overview of both devices and comparison values on the DitroniX [Mains Power Energy monitoring boards](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Compare-Mains-Power-IoT-Energy-Monitors).
+The below document has been put together in order to provide an overview of both devices and comparison values on the DitroniX [Mains Power Energy monitoring boards](https://ditronix.net/pages/compare-mains-power-energy-monitors).
 
 ## Registers
 
