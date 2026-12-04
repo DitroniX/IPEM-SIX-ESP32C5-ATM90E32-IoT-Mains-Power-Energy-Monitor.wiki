@@ -105,7 +105,7 @@ Only the AC Voltage V1 is used.  You need to set the PCB Jumpers
 
 AC Voltage sense input is from a transformer.
 
-THREE Current inputs maybe used, to CT1, CT2 and CT3
+THREE Current inputs may be used, to CT1, CT2 and CT3
 
 
 ## [Two Phase, Dual Phase and Split Phase](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations#split-phase)
