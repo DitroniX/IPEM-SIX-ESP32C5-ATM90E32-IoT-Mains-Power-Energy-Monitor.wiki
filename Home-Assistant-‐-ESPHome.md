@@ -8,5 +8,5 @@ Code can be found [here](https://github.com/DitroniX/Home-Assistant-Dev/tree/mai
 
 ### General DitroniX  | ESPHome Pages
 
-[![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://github.com/DitroniX/Home-Assistant-Dev)
+[![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://ditronix.github.io/projects/home-assistant/)
 
