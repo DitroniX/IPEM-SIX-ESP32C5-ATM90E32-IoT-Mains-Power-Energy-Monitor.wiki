@@ -91,7 +91,7 @@ The ATM90E32 devices have a Power Mode setting.  However for the normal everyday
 
 ![IPEM SIX - Default Jumpers Power Mode](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Default%20Jumpers%20Power%20Mode.png)
 
-Also [see](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Power-Mode-Error-%E2%80%90-Not-Correct-Data-from-ATM90E32)
+Also [see](https://ditronix.github.io/projects/ipem-six/Power-Mode-Error-%E2%80%90-Not-Correct-Data-from-ATM90E32.html)
 
 
 

@@ -6,7 +6,7 @@ AC Mains Current on the **IPEM SIX**, is safely monitored using an inductive non
 
 AC Current measurement is provided via CT Current Clamps, Current Transformers, or Rogowski Coils.  This electrical 'signal' is then passed to the ATM90E36, via a cable.  
 
-The [ATM90E32 has six ADC's](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32-Block-Diagram), which are analogue to digital convertors.  These convert the analogue signals into digital signals which the ATM chip can then process and produce meaningful information.
+The [ATM90E32 has six ADC's](https://ditronix.github.io/projects/ipem-six/ATM90E32-Block-Diagram.html), which are analogue to digital convertors.  These convert the analogue signals into digital signals which the ATM chip can then process and produce meaningful information.
 
 * Three ADC's for AC current (Current 1, 2 and 3)
 * Three ADC's for AC voltage (Voltage 1, 2 and 3).
@@ -49,7 +49,7 @@ The simple formula being P = I x V.
 
 Example being   240V x 0.5A = 120W
 
-The [mains voltage](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/AC-Mains-Voltage-Sense-Input) is derived from safely sensing the mains AC voltage using a 'step-down' transformer, which importantly provides Galvanic Isolation and reduces the voltage from say 240V, down to 12V AC RMS.   A practical example is using a typical bell transformer.
+The [mains voltage](https://ditronix.github.io/projects/ipem-six/AC-Mains-Voltage-Sense-Input.html) is derived from safely sensing the mains AC voltage using a 'step-down' transformer, which importantly provides Galvanic Isolation and reduces the voltage from say 240V, down to 12V AC RMS.   A practical example is using a typical bell transformer.
 
 Once we have the AC Voltage, we then monitor the AC Current, which in most home installations, is using a CT Clamp.
 

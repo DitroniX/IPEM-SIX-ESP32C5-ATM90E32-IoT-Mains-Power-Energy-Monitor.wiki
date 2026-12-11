@@ -31,11 +31,11 @@ Jumpers are used to configure the type of Voltage and current use.
 
 ## AC Current
 
-[AC Current Monitoring](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring)
+[AC Current Monitoring](https://ditronix.github.io/projects/ipem-six/AC-Current-and-Power-Monitoring.html)
 
 ## Inputs
 
-These low voltage AC signal connections go to the [ATM90E32 ATM_V1P, ATM_V2P and ATM_V3P](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32-Block-Diagram) inputs.
+These low voltage AC signal connections go to the [ATM90E32 ATM_V1P, ATM_V2P and ATM_V3P](https://ditronix.github.io/projects/ipem-six/ATM90E32-Block-Diagram.html) inputs.
 
 The AC inputs are used for sensing the mains 50Hz to 60Hz sinewave and from this, the ATM90E32 can both detect, along with monitoring the current AC sinewave, the direction of current flow. For example, importing energy or exporting energy.
 

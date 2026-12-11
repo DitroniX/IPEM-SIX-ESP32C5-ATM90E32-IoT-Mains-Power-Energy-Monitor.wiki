@@ -22,7 +22,7 @@ AC V1, DC or USB.
 
 **NOTE**: If two, split or three phase AC inputs are used.  Then leave the V1-V2 and V2-V3 jumpers OFF!  AC power will be taken from V1 only.
 
-[See Jumper Settings](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations#board-power)
+[See Jumper Settings](https://ditronix.github.io/projects/ipem-six/Jumper-Configurations.html#board-power)
 
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/479ae590-c958-4261-8287-cfae35cad023" />
 

@@ -33,7 +33,7 @@ You could use other CT, of different makes and current ranges.
 
 The ATM90E36A Registers IgainA, IgainB, IgainC and IgainN, would be adjusted to suit the CTs in use.
 
-For register details see the [Wiki Register](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32-Registers) Page
+For register details see the [Wiki Register](https://ditronix.github.io/projects/ipem-six/ATM90E32-Registers.html) Page
 
 ## What is the maximum current of the OPTO output?
 

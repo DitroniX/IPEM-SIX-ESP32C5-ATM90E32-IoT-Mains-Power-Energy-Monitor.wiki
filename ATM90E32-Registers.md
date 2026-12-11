@@ -21,7 +21,7 @@ Use the [download raw file] to save the XLS file locally.
 ### [PDF View](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ATM90E36%20Registers.pdf) (Formatted for A3 Landscape).
 
 ##  Updates
-- 260709 Initial Document Uploaded to [IPEM SIX](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32-ATM90E36-Registers) GitHub
+- 260709 Initial Document Uploaded to [IPEM SIX](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers.html) GitHub
 
 ##  Example Dump from IPEM SIX ATM90E32 (Some registers are not used - see mapping)
 
