@@ -1,0 +1,91 @@
+[Back to IPEM SIX AC Current and Power Monitoring](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring)
+
+## Quick start with a Rogowski coil
+
+A Rogowski coil is a good option for a large conductor or busbar. A flexible coil can open and wrap around the conductor. Check the coil's datasheet for its output type before connecting it.
+
+1. **Identify the output.** A raw coil produces a signal proportional to the rate of change of current. A coil with an integrator produces a signal proportional to current. Check the voltage output range and any supply requirements.
+2. **Set up the input.** For a raw coil, power off the board, select the **Rogowski input path**. Use the Rogowski position on the selected terminal pair. Match the bank and phase to the correct metering IC. Configure the integrator on that IC. [IPEM SIX board settings](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations) In the firmware, enable the ATM90E32AS integrator for a raw coil. A coil with an external integrator needs a suitable voltage-input path and the IC integrator disabled.
+3. **Check against a known load.** With the circuit de-energized, fit the coil around **one insulated conductor** and close the loop fully. Follow the polarity marking and use the matching voltage phase for power measurement. Once the circuit is energized, compare the reading with a reference meter and check the import/export direction.
+
+**On this page** · [Choose a coil](#choose-a-rogowski-coil) · [Wiring and input design](#wiring-and-input-design) · [Firmware and calibration](#firmware-settings) · [Bench checks](#bench-checks-and-troubleshooting)
+
+## Choose a Rogowski coil
+
+A **rigid through-hole coil** works where a conductor can pass through its aperture. A **flexible coil** is easier to fit around large conductors or awkward busbar layouts. Choose an aperture that fits without forcing the coil, and check its voltage rating for the installation.
+
+For a **raw coil**, use the sensitivity at the actual mains frequency. For a **coil with an integrator**, check the specified output at rated primary current, including whether it is an RMS voltage. When comparing coils, use the lowest current you need to measure as well as the highest. A lower sensitivity gives more ADC headroom and less signal at light load.
+
+### Ratings
+
+An air-core coil avoids magnetic-core saturation. Its output still depends on current waveform and frequency, and the interface or ADC can reach its voltage limit. Check the coil's specified current range and insulation rating. At low currents, interference from nearby conductors can be significant relative to the coil signal.
+
+### Through-hole Rogowski coil (PA3202NL)
+
+The Pulse PA3202NL is the rigid coil used in the Atmel reference. The conductor passes through its fixed aperture. The raw output is proportional to the rate of change of current.
+
+[PA3202NL datasheet](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/508/PA320xNL_Series_DS.pdf#page=1)
+
+#### PA3202NL output examples
+
+The PA3202NL is specified at about **416 µV/A at 50 Hz** and **500 µV/A at 60 Hz**. These are nominal raw-coil outputs for sinusoidal current. [Pulse Sidewinder reference specifications](https://www.tti.com/content/dam/ttiinc/manufacturers/pulse/Resources/G043.pdf#page=6)
+
+<details open>
+<summary><strong>PA3202NL output at 50 and 60 Hz</strong></summary>
+
+<table width="100%">
+  <thead><tr><th width="300">Primary current (RMS)</th><th width="350">Coil output at 50 Hz</th><th width="350">Coil output at 60 Hz</th></tr></thead>
+  <tbody>
+    <tr><td>20 A</td><td>8.3 mV RMS</td><td>10 mV RMS</td></tr>
+    <tr><td>100 A</td><td>41.6 mV RMS</td><td>50 mV RMS</td></tr>
+    <tr><td>200 A</td><td>83.2 mV RMS</td><td>100 mV RMS</td></tr>
+  </tbody>
+</table>
+
+</details>
+
+At **2× analogue PGA**, the ATM90E32AS differential input ceiling is **360 mV RMS** for a sine wave. The example signals fit within that ceiling if the input path transfers them at approximately unity gain. The coil's specified range, conductor rating, and waveform still govern the usable installation range. Switch-mode and pulsed loads can produce larger coil peaks than a sine wave at the same RMS current. [ATM90E32AS input specifications](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf#page=8)
+
+### Flexible Rogowski coil
+
+These flexible current transformers are generally used for high current measuring and are not that ideal for typical domestic or offices etc. due to the size.
+
+Rogowski Current Transformers are non-invasive current sensing and are suitable for whole-building, industrial, multi-circuit, or solar monitoring.
+
+## Wiring and input design
+
+### Atmel reference design check
+
+The IPEM/EPEM boards with raw Rogowski support use the Atmel reference approach. On the reviewed IPEM SIX **1.2607.102** (bank A input 1 R47/R54 and bank B input 1 R75/R82), the raw Rogowski path bypasses the CT burden and uses a two-stage current-input filter. Each ADC input leg has **two stages**, each with a **1 kΩ** series resistor and an **18 nF** capacitor to ground.
+
+Atmel lists the **Pulse PA3202NL** as its reference coil. Check the selector and connector layout for your fitted board revision. [Atmel Rogowski schematic, p. 6](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf#page=6) · [Circuit description, p. 7](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf#page=7)
+
+### Cables
+
+Use the cable and termination recommended by the coil manufacturer. Keep the signal pair twisted and route it away from power wiring and switching sources where possible. If an extension is necessary, follow the manufacturer's shielding and length guidance, then repeat the zero and low-current checks with the extension fitted.
+
+## Firmware settings
+
+See [ATM90E32AS firmware example values](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values) for the CT calibration reference, gain limits, and the [raw Rogowski coil example](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values#raw-rogowski-coil-example).
+
+### Set gain and calibrate
+
+For a raw coil, set the integrator enable (`MMode0.didtEn`) as shown in the [firmware example](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values#raw-rogowski-coil-example). That setting is shared across channels on the ATM90E32AS. If the same IC also measures conventional CTs, check that the chosen sensor and integrator arrangement can produce a current-proportional signal on every channel.
+
+Start with enough analogue headroom for the largest expected signal. After selecting the gain and frequency, calibrate the coil at a known current in the linear region. For example, if a **20 A** reference reads **18 A** with an `Igain` of **24,000**, try **26,667** (24,000 × 20 ÷ 18) and recheck. These are illustrative values. The **100 A / 50 mA CT** fixture gain is the standard CT reference. Each coil needs its own calibration. [ATM90E32AS RMS calibration](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/Atmel-46103-SE-M90E32AS-ApplicationNote.pdf#page=22)
+
+## Bench checks and troubleshooting
+
+<details open>
+<summary><strong>Bench procedure and troubleshooting checks</strong></summary>
+
+1. Use an **isolated low-voltage AC current loop** and a reference meter. Pass the conductor through the coil once or make multiple passes in the same direction, with the return conductor outside the coil. Five passes carrying **10 A RMS** give **50 A equivalent**.
+2. Check the zero-current reading, then compare at a low point, a calibration point, and near your intended maximum. Record the frequency, coil model, jumper position, PGA setting, and reference current.
+3. If readings depart from the reference at the top of the range, check the waveform at the input for clipping. A coil with an air core avoids magnetic-core saturation, but the coil interface or ADC can still clip. Check the RMS register or application scaling if the waveform stays clean.
+4. If current looks right but power direction or power factor is unexpected, check coil polarity, voltage phase, and whether the signal is being integrated in the right place. For unstable low-current readings, check loop closure, connector and cable routing, and interference from nearby conductors.
+
+</details>
+
+For currents above the firmware's unscaled RMS reporting range, use the [register and display scaling guidance](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values#full-range-current-readout) after calibrating the actual coil.
+
+For the jumper trace and voltage-output clamp bench test, see [AC Current and Power - CT Clamps](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps#burden-free-input-and-firmware-settings).
