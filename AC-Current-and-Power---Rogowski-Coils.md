@@ -48,6 +48,10 @@ At **2× analogue PGA**, the ATM90E32AS differential input ceiling is **360 mV R
 
 ### Flexible Rogowski coil
 
+![Meatrol MRC-36, MRC-24 and MRC-16 flexible Rogowski coils, left to right](https://raw.githubusercontent.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/main/Datasheets%20and%20Information/Meatrol-MRC-coils-cropped.svg)
+
+*Meatrol flexible Rogowski coils, left to right: MRC-36, MRC-24, and MRC-16.*
+
 These flexible current transformers are generally used for high current measuring and are not that ideal for typical domestic or offices etc. due to the size.
 
 Rogowski Current Transformers are non-invasive current sensing and are suitable for whole-building, industrial, multi-circuit, or solar monitoring.
