@@ -51,6 +51,27 @@ double primaryAmps = meter.GetLineCurrentCT1() * currentScaleCT1;
 
 Here `meter` is the instance for the selected IC. Apply equivalent scaling in the host application if it reads the registers directly. Keep power and energy calibration separate.
 
+## High-current CT clamps (100–500 A)
+
+Use a **50 mA current-output CT** rated for the expected primary current. Each row below uses a different CT primary rating with the same 50 mA secondary rating. In standard CT mode, **50 mA RMS** produces about **240 mV RMS** across the **4.8 Ω burden** on the reviewed input circuit.
+
+Use **2× analogue PGA** and calibrate first with the standard reference CT. The estimates below assume **38,500 (0x9664)** was calibrated with the **100 A / 50 mA** reference on the same channel, with the same burden and gain settings. On ATM90E32AS, `0x0015` is a valid example for 2× analogue gain on all three current channels. Verify and recalibrate after changing the legacy FliX or FLEX settings.
+
+<table width="100%">
+  <thead><tr><th width="130">Primary range</th><th width="155">CT rating</th><th width="160">Current ratio</th><th width="195">Starting <code>IgainA</code></th><th width="160">Display multiplier</th><th width="200">Target <code>IrmsA</code> at rated current</th></tr></thead>
+  <tbody>
+    <tr><td>0–100 A</td><td>100 A / 50 mA</td><td>2,000:1</td><td>19,250 (<code>0x4B32</code>)</td><td>2×</td><td>50,000</td></tr>
+    <tr><td>0–200 A</td><td>200 A / 50 mA</td><td>4,000:1</td><td>19,250 (<code>0x4B32</code>)</td><td>4×</td><td>50,000</td></tr>
+    <tr><td>0–300 A</td><td>300 A / 50 mA</td><td>6,000:1</td><td>19,250 (<code>0x4B32</code>)</td><td>6×</td><td>50,000</td></tr>
+    <tr><td>0–400 A</td><td>400 A / 50 mA</td><td>8,000:1</td><td>19,250 (<code>0x4B32</code>)</td><td>8×</td><td>50,000</td></tr>
+    <tr><td>0–500 A</td><td>500 A / 50 mA</td><td>10,000:1</td><td>19,250 (<code>0x4B32</code>)</td><td>10×</td><td>50,000</td></tr>
+  </tbody>
+</table>
+
+The table targets **50,000 counts** (50.000 A in the register-derived driver reading) at the top of each range. Apply the multiplier once in the current readout. For example, a **400 A / 50 mA** CT at **200 A** supplies **25 mA**, targets **25,000 counts**, and displays **200 A** after multiplying **25.000 by 8**.
+
+If your calibrated 100 A / 50 mA reference coefficient differs, start with **half that coefficient** for these 50 mA examples. Verify several points against a reference meter. The display scaling provides register headroom. Verify CT and ADC linearity separately, and calibrate power and energy for the sensor and range in use. [High-current clamp selection](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps#high-current-ct-clamps-100500-a)
+
 ## Raw Rogowski coil example
 
 Select the burden-free input path described in the [Rogowski guide](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils#wiring-and-input-design). Enable the raw-coil integrator by setting **`MMode0.didtEn` (bit 10)**. For example, setting that bit in the 50 Hz configuration word `0x0185` gives `0x0585`. Preserve the actual wiring and frequency fields. The integrator applies to the IC, so use an appropriate signal path if mixing sensor types. For a coil with an external integrator, use compatible voltage input and leave the IC integrator off. Calibrate each coil against a reference current. [ATM90E32AS metering method](https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/Atmel-46003-SE-M90E32AS-Datasheet.pdf#page=56)
