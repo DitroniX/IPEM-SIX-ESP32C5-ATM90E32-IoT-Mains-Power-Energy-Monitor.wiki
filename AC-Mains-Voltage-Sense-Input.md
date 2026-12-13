@@ -59,6 +59,12 @@ The AC input voltage needs to be roughly 8V to 12V, with a maximum of around 20V
 
 See [AC Mains Voltage Transformers](AC-Mains-Voltage-Transformers) for transformer examples, VA calculations and voltage measurements.
 
+#### Transformer connection diagram
+
+![Transformer Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20AC%20Input.png)
+
+[Transformer Connections PDF](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20AC%20Input.pdf)
+
 ##  Single Phase
 
 This is the typical house or office, where you have a single phase supply.
