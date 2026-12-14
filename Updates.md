@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-07-29 - IPEM SIX now in stock.
 
--   26-07-09 - FLIX Lite for IPEM SIX uploaded.  This is a bring up application and is flashed to all boards prior to shipping.
-
 ## Repository update history
+
+-   26-07-09 - FLIX Lite for IPEM SIX uploaded.  This is a bring up application and is flashed to all boards prior to shipping.
 
 -   26-06-20 - Added a complete IPEM SIX - [ESPHome Home Assistant Integration](https://ditronix.github.io/code/Home-Assistant-Dev/YAML%20Examples/IPEM%20SIX/).
 
