@@ -28,3 +28,7 @@ The IPEM SIX is also featured on the below [YouTube](https://www.youtube.com/wat
 **IPEM SIX Underside**
 
 ![IPEM SIX Underside](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Underside.png)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

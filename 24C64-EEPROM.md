@@ -25,8 +25,6 @@ Control of the 24C64 is via I2C using standard EEPROM libraries.  The address is
  * Hex 0x50 (80)	 EEPROM
  * Hex 0x58 (88)	 EEPROM (Reserved Address)
 
+## Related board reference
 
-
-
-
-
+[Board devices and functions](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
