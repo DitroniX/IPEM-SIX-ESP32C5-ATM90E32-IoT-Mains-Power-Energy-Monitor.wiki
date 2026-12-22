@@ -1,6 +1,6 @@
 IPEM SIX monitors AC current on supported channels using an external sensor. Use the sensor and current-input settings for your board revision.
 
-![IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20Current%20Monitoring.png)
+![IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20SIX%20Current%20Monitoring.png)
 
 ## Current Measurement and Cables
 

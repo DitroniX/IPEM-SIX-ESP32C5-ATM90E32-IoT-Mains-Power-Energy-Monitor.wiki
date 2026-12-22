@@ -14,7 +14,7 @@ Any errors, omissions and comments welcomed
 
 ## IPEM SIX ATM90E32 Registers
 
-### [XLS](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20ATM90E32%20ATM90E36%20Registers.xlsx) (Excel Spreadsheet)
+### [XLS](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20SIX%20ATM90E32%20ATM90E36%20Registers.xlsx) (Excel Spreadsheet)
 
 Use the [download raw file] to save the XLS file locally.
 

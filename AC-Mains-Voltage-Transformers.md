@@ -55,8 +55,8 @@ At the 90 V, 60 Hz test point for Japan, the secondary voltage is low for voltag
 
 ## Transformer connection diagram
 
-![Transformer Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20AC%20Input.png)
+![Transformer Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20SIX%20AC%20Input.png)
 
-[Transformer Connections PDF](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20AC%20Input.pdf)
+[Transformer Connections PDF](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20SIX%20AC%20Input.pdf)
 
 [Back to AC Mains Voltage Sense Input](AC-Mains-Voltage-Sense-Input)

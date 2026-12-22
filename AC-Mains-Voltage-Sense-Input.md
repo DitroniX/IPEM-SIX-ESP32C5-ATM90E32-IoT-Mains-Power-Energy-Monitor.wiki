@@ -19,7 +19,7 @@ World typically is 220V-240 V @ 50 Hz
 
 The boards have a four input terminal block, which allows you to provide a _low voltage_ AC 'signal' which is used by the ATM90E32, to synchronise the mains electricity sinewave and determine the flow of energy, i.e. import and export.
 
-![IPEM SIX - Terminal Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20-%20Terminal%20Connections.png)
+![IPEM SIX - Terminal Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20SIX%20-%20Terminal%20Connections.png)
 
 A low voltage AC signal (8 to 12V AC RMS), is typically provided, for safety reasons, via SELV mains transformer.  
 
@@ -46,7 +46,7 @@ AC Voltage Input Connections are:
 * 3 - Phase 3
 * COM - Common
 
-![](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AC%20Three%20Phase%20Sinewave%20Plot.jpg)
+![](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/AC%20Three%20Phase%20Sinewave%20Plot.jpg)
 
 ### **AC Voltage**
 
@@ -61,9 +61,9 @@ See [AC Mains Voltage Transformers](AC-Mains-Voltage-Transformers) for transform
 
 #### Transformer connection diagram
 
-![Transformer Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20AC%20Input.png)
+![Transformer Connections](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20SIX%20AC%20Input.png)
 
-[Transformer Connections PDF](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20SIX%20AC%20Input.pdf)
+[Transformer Connections PDF](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20SIX%20AC%20Input.pdf)
 
 ##  Single Phase
 

@@ -14,7 +14,7 @@ The **IPEM SIX** includes a 24C64 (P24C64C), EEPROM
 
 ### Datasheet
 
-[P24C64C Datasheet](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/AT24C32-64%20EEPROM%20Datasheet.pdf)
+[P24C64C Datasheet](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Datasheets/AT24C32-64%20EEPROM%20Datasheet.pdf)
 
 ### I2C
 
