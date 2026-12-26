@@ -1,5 +1,17 @@
 The **IPEM SIX** ESP32-C5 | ATM90E32 | IoT Mains Power Energy Monitor, has been designed to be flexible and whilst providing Energy Monitoring functionality, it also has other options for experimenting.
 
+<!-- transformer-analysis-links -->
+## Transformer analysis and measured comparisons
+
+See [AC Mains Transformer Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) for the recorded setup, transformer comparisons, off-load voltages, waveform/THD examples and the meaning of the gain settings.
+
+- The measurements were made on **IPEM S3-AI**, not this board. Check this board's metering IC, divider, input limits and control wiring before applying the method or selecting a transformer.
+- SPI RMS calibration and raw-waveform DMA capability are different features. Do not assume an ATM90E32AS board supports the ATM90E36A streaming mode or runs the S3 firmware unchanged.
+- [Related IPEM/EPEM voltage and transformer pages](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis#other-ipem-and-epem-monitors) link the corresponding board-specific guides.
+
+<!-- /transformer-analysis-links -->
+
+
 ## AC Monitoring
 All AC Mains is safely and galvanically isolated using a low voltage transformer. Examples are bell transformers.
 
@@ -127,3 +139,5 @@ This can be caused by:
 
 * AC Low Voltage Input too low (or too high).
 * Ensure the formula, or Voltage Gain used for the ATM90E36 voltage reference (uGain = UgainA | 20200 Default Starting Value), is correct.
+
+DitroniX.net

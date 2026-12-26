@@ -1,5 +1,8 @@
 # IPEM SIX
 
+[DMA and waveform data](https://docs.ditronix.net/projects/ipem-six/DMA-Overview) — E32/E36 differences, board control options, S3 examples, code, tools and measured results.
+
+
 <!-- ditronix-project-overview -->
 IPEM SIX monitors mains voltage, current, power and energy using an ESP32-C5, two ATM90E32AS metering devices and six current inputs.
 <!-- /ditronix-project-overview -->
@@ -51,3 +54,5 @@ The IPEM SIX is also featured on the below [YouTube](https://www.youtube.com/wat
 
 
 [Graphical board diagram and printable PDF](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Schematic diagrams](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Schematic-Diagram)
+
+DitroniX.net
